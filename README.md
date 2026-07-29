@@ -16,23 +16,23 @@ Developed as part of the **Microprocessors (EEM-0212)** course at **Bursa Techni
 
 | Component | Specification / Description | Quantity |
 | :--- | :--- | :--- |
-| **Microcontroller** | Microchip PIC16F877A (8-bit RISC, 20 MHz support)[cite: 1] | 1 |
-| **Servo Motor** | SG90 Micro Servo (4.8V - 6.0V, $0^\circ - 180^\circ$ range)[cite: 1] | 1 |
-| **Crystal Oscillator** | 20 MHz[cite: 1] | 1 |
-| **Capacitors** | 33 pF Ceramic Disc Capacitors[cite: 1] | 2 |
-| **Resistor** | $4.7\text{ k}\Omega$[cite: 1] | 1 |
-| **Power Supply** | 5V DC Adapter[cite: 1] | 1 |
-| **Prototyping** | Breadboard & Jumper Wires[cite: 1] | Setup |
+| **Microcontroller** | Microchip PIC16F877A (8-bit RISC, 20 MHz support) | 1 |
+| **Servo Motor** | SG90 Micro Servo (4.8V - 6.0V, $0^\circ - 180^\circ$ range) | 1 |
+| **Crystal Oscillator** | 20 MHz | 1 |
+| **Capacitors** | 33 pF Ceramic Disc Capacitors | 2 |
+| **Resistor** | $4.7\text{ k}\Omega$ | 1 |
+| **Power Supply** | 5V DC Adapter | 1 |
+| **Prototyping** | Breadboard & Jumper Wires | Setup |
 
 ---
 
 ## ⚙️ Technical Specifications & Signal Timing
 
-The SG90 servo motor requires a standard 20 ms PWM period ($50\text{ Hz}$). The angular positioning is controlled using specific high-pulse durations[cite: 1]:
+The SG90 servo motor requires a standard 20 ms PWM period ($50\text{ Hz}$). The angular positioning is controlled using specific high-pulse durations:
 
-* **$0^\circ$ Angle:** $800\,\mu\text{s}$ High Pulse / $19.2\text{ ms}$ Low Pulse[cite: 1]
-* **$90^\circ$ Angle:** $1500\,\mu\text{s}$ High Pulse / $18.5\text{ ms}$ Low Pulse[cite: 1]
-* **$180^\circ$ Angle:** $2200\,\mu\text{s}$ High Pulse / $17.8\text{ ms}$ Low Pulse[cite: 1]
+* **$0^\circ$ Angle:** $800\,\mu\text{s}$ High Pulse / $19.2\text{ ms}$ Low Pulse
+* **$90^\circ$ Angle:** $1500\,\mu\text{s}$ High Pulse / $18.5\text{ ms}$ Low Pulse
+* **$180^\circ$ Angle:** $2200\,\mu\text{s}$ High Pulse / $17.8\text{ ms}$ Low Pulse
 
 ---
 
